@@ -1,0 +1,11 @@
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\bin\Release\chempphysicsmodmaneger.exe.config
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\bin\Release\chempphysicsmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\bin\Release\chempphysicsmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.csproj.AssemblyReference.cache
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.Form1.resources
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.Properties.Resources.resources
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.csproj.GenerateResource.cache
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.csproj.CoreCompileInputs.cache
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.exe
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.pdb
+C:\Users\BabyY\OneDrive\Documents\chempphysicsmodmaneger\chempphysicsmodmaneger\obj\Release\chempphysicsmodmaneger.exe.config
